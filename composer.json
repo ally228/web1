@@ -1,0 +1,14 @@
+{
+    "name": "acer/itws03",
+    "description": "Job seeker Website",
+    "authors": [
+        {"name": "Lyka Limos",
+        "email": "lykalimos.neust@gmail.com"}
+    ],
+    "autoload": {
+        "psr-4": {
+            "Framework\\": "Framework/",
+            "App\\": "App/"
+        }
+    }
+}
